@@ -1,3 +1,7 @@
+## [0.2.1] - 2026-12-22
+
+This release changes only internal code, with nothing a user sees.
+
 ## v0.2.0 [2025-04-18]
 
 _What's new?_
